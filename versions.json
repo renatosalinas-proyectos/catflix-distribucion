@@ -8,10 +8,10 @@
     "available": true
   },
   "googleTv": {
-    "versionCode": 65,
-    "versionName": "0.15.13 · regreso PiP para Mi TV Stick",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.13-mi-stick/app-googleTv-release.apk",
-    "sha256": "a5f058720ed929fc6b50771e10cd4b254a5e2ff2e318b8e61c0c3eaad1799d02",
+    "versionCode": 64,
+    "versionName": "0.15.13 · versión Google TV estándar",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.13-google-tv/app-googleTv-release.apk",
+    "sha256": "ad50a7c09d282d876e33a803e05dec577f60fd5e001062767f10cc2f9f910a65",
     "available": true
   },
   "admin": {
