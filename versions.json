@@ -8,10 +8,10 @@
     "available": true
   },
   "googleTv": {
-    "versionCode": 64,
-    "versionName": "0.15.13 · versión Google TV estándar",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.13-google-tv/app-googleTv-release.apk",
-    "sha256": "ad50a7c09d282d876e33a803e05dec577f60fd5e001062767f10cc2f9f910a65",
+    "versionCode": 65,
+    "versionName": "0.15.14 · brillo por sesión y actualizador corregido",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.14-google-tv/app-googleTv-release.apk",
+    "sha256": "a275d2eaa9963004911bb0404e83921aa54aa0a6adbbbcd3d0419e930a2e00f9",
     "available": true
   },
   "admin": {
