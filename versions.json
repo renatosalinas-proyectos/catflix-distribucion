@@ -42,5 +42,12 @@
     "sha256": "a5f058720ed929fc6b50771e10cd4b254a5e2ff2e318b8e61c0c3eaad1799d02",
     "available": true,
     "device": "Xiaomi Mi TV Stick MITV-AESP0 · Android TV 9"
+  },
+  "googleTvStandard": {
+    "versionCode": 66,
+    "versionName": "0.15.15 · atenuación de imagen y canal de actualización separado",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.15-google-tv/app-googleTv-release.apk",
+    "sha256": "e2a9eda4a56e3b60f68d1a61efcbdc2a22b61061259328d975c6871bc31fa444",
+    "available": true
   }
 }
