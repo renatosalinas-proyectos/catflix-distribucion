@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "android": {
-    "versionCode": 50,
-    "versionName": "0.13.19 · controles táctiles y señales separadas",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.19-android/CatFlix-Android-0.13.19.apk",
-    "sha256": "0e4611e6f382b2ebac4938ab74b071575c9598211ca6ea1134a082f25ecb16cd",
+    "versionCode": 51,
+    "versionName": "0.13.20 · información y señales separadas",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.20-android/CatFlix-Android-0.13.20.apk",
+    "sha256": "a064fe3c1c065330a5bb3d073db92168462ad32b82e691d464019e3fdb35c9af",
     "available": true
   },
   "googleTv": {
