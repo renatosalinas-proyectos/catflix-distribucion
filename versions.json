@@ -28,10 +28,10 @@
     "sha256": "187fc708d86cd6dcf952347e7368af8b57e6ab80f3150b86cc8c20b890fcba45"
   },
   "fireTvOs5": {
-    "versionCode": 15,
-    "versionName": "0.3.1 · compatibilidad Xtream TS/HLS",
-    "url": "https://renatosalinas-proyectos.github.io/catflix-distribucion/CatFlix-Fire-TV-0.3.1.apk",
-    "sha256": "d6e9537d9593a3f790df7a8c4f0ffc222e30fd76bd88a05f444238135d803e0c",
+    "versionCode": 19,
+    "versionName": "0.3.5 · inicio directo y arranque priorizado",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.3.5-fire-tv-os5/app-release.apk",
+    "sha256": "6728d3d8d3ffdd909a0acac47623a39e0a56b338e40ea7be5e3c2eeabf6e8583",
     "available": true,
     "device": "Fire TV Stick (2.ª gen., Fire OS 5)"
   },
