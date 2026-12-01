@@ -6,7 +6,7 @@
     "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.21-android/CatFlix-Android-0.13.21.apk",
     "sha256": "ef1d3a59c5282b036626c6e90d620b858a22ea4440722fa012ff5f5ae29eca0f",
     "available": true
-  }
+  },
   "googleTv": {
     "versionCode": 65,
     "versionName": "0.15.14 · brillo por sesión y actualizador corregido",
