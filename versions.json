@@ -57,5 +57,13 @@
     "sha256": "6d5b5cf214f4f8b86ac8b32bcb17d078547a7356d7d298943ec868b9d0029692",
     "available": true,
     "device": "Google TV · edición de prueba separada"
+  },
+  "tabletUser": {
+    "versionCode": 50,
+    "versionName": "0.13.19-tablet-preview · versión de prueba",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.19-tablet-preview/CatFlix-Usuario-Tablet-0.13.19.apk",
+    "sha256": "db0fe323725944432dc49cda72d3250b658dae0a0ff5ac4c2e8805fe99200173",
+    "available": true,
+    "device": "Tablets Android · edición independiente"
   }
 }
