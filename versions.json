@@ -49,5 +49,13 @@
     "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.15-google-tv/app-googleTv-release.apk",
     "sha256": "e2a9eda4a56e3b60f68d1a61efcbdc2a22b61061259328d975c6871bc31fa444",
     "available": true
+  },
+  "googleTvPreview": {
+    "versionCode": 66,
+    "versionName": "0.15.15 · prueba de avance en nube y marco PiP 2",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.15-google-tv-cloud-pip-preview/CatFlix-Google-TV-Preview-0.15.15.apk",
+    "sha256": "6d5b5cf214f4f8b86ac8b32bcb17d078547a7356d7d298943ec868b9d0029692",
+    "available": true,
+    "device": "Google TV · edición de prueba separada"
   }
 }
