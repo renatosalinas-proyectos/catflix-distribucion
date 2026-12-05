@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "android": {
-    "versionCode": 53,
-    "versionName": "0.13.22 · señales alternativas compactas",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.22-android/CatFlix-Android-0.13.22.apk",
-    "sha256": "860269da5020415dc149096491cab1564f9264f1b95f18cfa8ae259a21d61ee5",
+    "versionCode": 54,
+    "versionName": "0.13.23 · avance sincronizado entre dispositivos",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.23-android/CatFlix-Android-0.13.23.apk",
+    "sha256": "ce1af1e14bf59bf77be9d9b619f2c24a2b0003290f05d1afbc8f0919bd2e2355",
     "available": true
   },
   "googleTv": {
@@ -65,5 +65,13 @@
     "sha256": "8b62401643847950d7f44b755b86f748031701a01102b7657199f417cc408d4f",
     "available": true,
     "device": "Tablets Android · edición independiente"
+  },
+  "philipsUser": {
+    "versionCode": 55,
+    "versionName": "0.13.24 · menú legible, brillo y PiP",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.24-philips-android/CatFlix-Usuario-Philips-0.13.24.apk",
+    "sha256": "bfb876ea8afa641a2ce0a0d2f9cd6ddc0ce34618e74c0bc7226efc3fc076d4ec",
+    "available": true,
+    "device": "Televisores Philips con Android TV"
   }
 }
