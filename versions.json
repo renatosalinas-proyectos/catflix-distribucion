@@ -67,10 +67,10 @@
     "device": "Tablets Android · edición independiente"
   },
   "philipsUser": {
-    "versionCode": 55,
-    "versionName": "0.13.24 · menú legible, brillo y PiP",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.24-philips-android/CatFlix-Usuario-Philips-0.13.24.apk",
-    "sha256": "f39e491d0accd552fc986a2970301c4c6d40478e466eabc65128f41ee53051d0",
+    "versionCode": 56,
+    "versionName": "0.13.25 · menú de canales sin panel azul",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.25-philips-android/CatFlix-Usuario-Philips-0.13.25.apk",
+    "sha256": "d950b0351909765a5ddf6815c2ff6ac2779a912e6b4c568b60e5b3963aa4e69b",
     "available": true,
     "device": "Televisores Philips con Android TV"
   }
