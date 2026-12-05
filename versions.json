@@ -8,24 +8,24 @@
     "available": true
   },
   "googleTv": {
-    "versionCode": 67,
-    "versionName": "0.15.16 · APK firmada actualizada",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.16-google-tv/app-googleTv-release.apk",
-    "sha256": "2150ad05f9fbd3f91407f9e0213ffcf018bf4da485414c95f4309e099e0820a6",
+    "versionCode": 68,
+    "versionName": "0.15.17 · sincronización multimedia",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.17-google-tv/app-googleTv-release.apk",
+    "sha256": "194da6a333dc986edc5a892a017ffb0c1db9b185e9c9c642d1a6460a3b09ee82",
     "available": true
   },
   "admin": {
-    "versionCode": 49,
-    "versionName": "0.13.18 · menú universal restaurado",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.18-admin-android/CatFlix-Administrador-0.13.18.apk",
-    "sha256": "f7f0f49731a56156348b458dbedfa8b68c8c6b327f3c9784bcd5b4984705b645",
+    "versionCode": 51,
+    "versionName": "0.13.20 · progreso multimedia sincronizado",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.20-admin-android/CatFlix-Administrador-0.13.20.apk",
+    "sha256": "47728ab39ef4a44e1be5c865be560119aa21d4196fb8d201ad1b8b22abb53099",
     "available": true
   },
   "windows": {
     "available": true,
-    "versionName": "0.2.1-beta · navegación y reanudación de episodios",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/catflix-windows-0.2.1/CatFlix-Windows-x64-0.2.1-BETA.zip",
-    "sha256": "187fc708d86cd6dcf952347e7368af8b57e6ab80f3150b86cc8c20b890fcba45"
+    "versionName": "0.2.2-beta",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/catflix-windows-0.2.2/CatFlix-Windows-x64-0.2.2-BETA.zip",
+    "sha256": "2087d7cb5b1f0e1cf9789b0e73e18e4eb55537939c20686ac789ae59ba7eb0f7"
   },
   "fireTvOs5": {
     "versionCode": 19,
@@ -36,18 +36,18 @@
     "device": "Fire TV Stick (2.ª gen., Fire OS 5)"
   },
   "miStick": {
-    "versionCode": 67,
-    "versionName": "0.15.16 · Xiaomi Mi TV Stick (Android 9)",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.16-google-tv/app-googleTv-release.apk",
-    "sha256": "2150ad05f9fbd3f91407f9e0213ffcf018bf4da485414c95f4309e099e0820a6",
+    "versionCode": 68,
+    "versionName": "0.15.17 · Xiaomi Mi TV Stick (Android 9)",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.17-google-tv/app-googleTv-release.apk",
+    "sha256": "194da6a333dc986edc5a892a017ffb0c1db9b185e9c9c642d1a6460a3b09ee82",
     "available": true,
     "device": "Xiaomi Mi TV Stick MITV-AESP0 · Android TV 9"
   },
   "googleTvStandard": {
-    "versionCode": 67,
-    "versionName": "0.15.16 · APK firmada actualizada",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.16-google-tv/app-googleTv-release.apk",
-    "sha256": "2150ad05f9fbd3f91407f9e0213ffcf018bf4da485414c95f4309e099e0820a6",
+    "versionCode": 68,
+    "versionName": "0.15.17 · sincronización multimedia",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.17-google-tv/app-googleTv-release.apk",
+    "sha256": "194da6a333dc986edc5a892a017ffb0c1db9b185e9c9c642d1a6460a3b09ee82",
     "available": true
   },
   "googleTvPreview": {
@@ -59,10 +59,10 @@
     "device": "Google TV · edición de prueba separada"
   },
   "tabletUser": {
-    "versionCode": 51,
-    "versionName": "0.13.20 · señales alternativas compactas",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.20-tablet/CatFlix-Usuario-Tablet-0.13.20.apk",
-    "sha256": "8b62401643847950d7f44b755b86f748031701a01102b7657199f417cc408d4f",
+    "versionCode": 52,
+    "versionName": "0.13.21 · avance sincronizado",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.21-tablet/CatFlix-Usuario-Tablet-0.13.21.apk",
+    "sha256": "834230379d38085200b3b463b3ff856d3dd3e6fb77c33e0d7ed69143726d2c97",
     "available": true,
     "device": "Tablets Android · edición independiente"
   },
