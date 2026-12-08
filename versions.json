@@ -59,10 +59,10 @@
     "device": "Google TV · edición de prueba separada"
   },
   "tabletUser": {
-    "versionCode": 52,
-    "versionName": "0.13.21 · avance sincronizado",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.21-tablet/CatFlix-Usuario-Tablet-0.13.21.apk",
-    "sha256": "834230379d38085200b3b463b3ff856d3dd3e6fb77c33e0d7ed69143726d2c97",
+    "versionCode": 53,
+    "versionName": "0.13.22 · avance sincronizado cada minuto",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.22-tablet/CatFlix-Usuario-Tablet-0.13.22.apk",
+    "sha256": "33ec07816740e3d2aa6cccd546e6c084fc8051ba5547ab0d5892e8e93bb50ac2",
     "available": true,
     "device": "Tablets Android · edición independiente"
   },
