@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "android": {
-    "versionCode": 57,
-    "versionName": "0.13.26 · audio en vivo y categorías rápidas",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.26-android/CatFlix-Android-0.13.26.apk",
-    "sha256": "fe8a9643a3bfa121721ca94be2afd29cbd170b5cc769a6c2470cab8c6d6d6601",
+    "versionCode": 58,
+    "versionName": "0.13.27 · audio restaurado",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.27-android/CatFlix-Android-0.13.27.apk",
+    "sha256": "a63f0329920b9cd60090b5791eaf6154d7188509dab007d0023285cacbb6ac49",
     "available": true
   },
   "googleTv": {
-    "versionCode": 70,
-    "versionName": "0.15.19 · audio en vivo y categorías rápidas",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.19-google-tv/CatFlix-Google-TV-0.15.19.apk",
-    "sha256": "6608aa3e58c4f15e11dae9fce627d8042c2af2ff24eea2fdf4c26ad4d228ec04",
+    "versionCode": 71,
+    "versionName": "0.15.20 · audio restaurado",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.20-google-tv/CatFlix-Google-TV-0.15.20.apk",
+    "sha256": "3be4e7367c523492c410f6a26fad1fbaa20ff839406a95d1180253f8ceccf9dd",
     "available": true
   },
   "admin": {
@@ -44,10 +44,10 @@
     "device": "Xiaomi Mi TV Stick MITV-AESP0 · Android TV 9"
   },
   "googleTvStandard": {
-    "versionCode": 70,
-    "versionName": "0.15.19 · audio en vivo y categorías rápidas",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.19-google-tv/CatFlix-Google-TV-0.15.19.apk",
-    "sha256": "6608aa3e58c4f15e11dae9fce627d8042c2af2ff24eea2fdf4c26ad4d228ec04",
+    "versionCode": 71,
+    "versionName": "0.15.20 · audio restaurado",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.20-google-tv/CatFlix-Google-TV-0.15.20.apk",
+    "sha256": "3be4e7367c523492c410f6a26fad1fbaa20ff839406a95d1180253f8ceccf9dd",
     "available": true
   },
   "googleTvPreview": {
