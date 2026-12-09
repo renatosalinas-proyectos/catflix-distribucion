@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "android": {
-    "versionCode": 54,
-    "versionName": "0.13.23 · avance sincronizado entre dispositivos",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.23-android/CatFlix-Android-0.13.23.apk",
-    "sha256": "ce1af1e14bf59bf77be9d9b619f2c24a2b0003290f05d1afbc8f0919bd2e2355",
+    "versionCode": 55,
+    "versionName": "0.13.24 · categorías PPV, audio en vivo y avance cada minuto",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.24-android/CatFlix-Android-0.13.24.apk",
+    "sha256": "18b97d107f0b4cf7fe97529c91f32a9750e6c655e9058bad5222725ea4d4a005",
     "available": true
   },
   "googleTv": {
-    "versionCode": 68,
-    "versionName": "0.15.17 · sincronización multimedia",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.17-google-tv/app-googleTv-release.apk",
-    "sha256": "194da6a333dc986edc5a892a017ffb0c1db9b185e9c9c642d1a6460a3b09ee82",
+    "versionCode": 69,
+    "versionName": "0.15.18 · categorías PPV, audio en vivo y avance cada minuto",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.18-google-tv/app-googleTv-release.apk",
+    "sha256": "4610ff24af5450bbd3801afffe4b4395df8b7e965aae28be03f77dbd0850304a",
     "available": true
   },
   "admin": {
@@ -44,10 +44,10 @@
     "device": "Xiaomi Mi TV Stick MITV-AESP0 · Android TV 9"
   },
   "googleTvStandard": {
-    "versionCode": 68,
-    "versionName": "0.15.17 · sincronización multimedia",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.17-google-tv/app-googleTv-release.apk",
-    "sha256": "194da6a333dc986edc5a892a017ffb0c1db9b185e9c9c642d1a6460a3b09ee82",
+    "versionCode": 69,
+    "versionName": "0.15.18 · categorías PPV, audio en vivo y avance cada minuto",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.18-google-tv/app-googleTv-release.apk",
+    "sha256": "4610ff24af5450bbd3801afffe4b4395df8b7e965aae28be03f77dbd0850304a",
     "available": true
   },
   "googleTvPreview": {
