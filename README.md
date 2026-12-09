@@ -1,6 +1,6 @@
 # CatFlix: distribución
 
-Este repositorio público guarda únicamente las versiones aprobadas para distribuir. No almacenar código fuente, credenciales Xtream, claves de firma ni datos de usuarios.
+Este repositorio público guarda únicamente las versiones aprobadas para distribuir. No almacenar código fuente, credenciales Xtream, claves de firma ni datos de usuarios. Los APK se descargan desde releases públicos de este repositorio.
 
 ## Descargas directas
 
