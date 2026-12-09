@@ -23,9 +23,9 @@
   },
   "windows": {
     "available": true,
-    "versionName": "0.2.2-beta · sincronización corregida",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/catflix-windows-0.2.2-sync-fix/CatFlix-Windows-x64-0.2.2-BETA.zip",
-    "sha256": "54360403cd3ff55d5dc98b8a0798539af346f488b34bc620ebcb80fb0ad1e606"
+    "versionName": "0.2.3-beta · sincronización de favoritos y recientes",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/catflix-windows-0.2.3/CatFlix-Windows-x64-0.2.3-BETA.zip",
+    "sha256": "fe780633c0093a3b59dd156fbb0999b9df54096c11efa334f4b4957b9f89eb5b"
   },
   "fireTvOs5": {
     "versionCode": 19,
