@@ -3,14 +3,14 @@
   "android": {
     "versionCode": 58,
     "versionName": "0.13.27 · audio restaurado",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.27-android/CatFlix-Android-0.13.27.apk",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.27-android/CatFlix-Android-0.13.27.apk",
     "sha256": "a63f0329920b9cd60090b5791eaf6154d7188509dab007d0023285cacbb6ac49",
     "available": true
   },
   "googleTv": {
     "versionCode": 71,
     "versionName": "0.15.20 · audio restaurado",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.20-google-tv/CatFlix-Google-TV-0.15.20.apk",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.20-google-tv/CatFlix-Google-TV-0.15.20.apk",
     "sha256": "3be4e7367c523492c410f6a26fad1fbaa20ff839406a95d1180253f8ceccf9dd",
     "available": true
   },
@@ -46,7 +46,7 @@
   "googleTvStandard": {
     "versionCode": 71,
     "versionName": "0.15.20 · audio restaurado",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.20-google-tv/CatFlix-Google-TV-0.15.20.apk",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.20-google-tv/CatFlix-Google-TV-0.15.20.apk",
     "sha256": "3be4e7367c523492c410f6a26fad1fbaa20ff839406a95d1180253f8ceccf9dd",
     "available": true
   },
