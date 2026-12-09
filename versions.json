@@ -24,8 +24,8 @@
   "windows": {
     "available": true,
     "versionName": "0.2.2-beta",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/catflix-windows-0.2.2/CatFlix-Windows-x64-0.2.2-BETA.zip",
-    "sha256": "2087d7cb5b1f0e1cf9789b0e73e18e4eb55537939c20686ac789ae59ba7eb0f7"
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/catflix-windows-0.2.2/CatFlix-Windows-x64-0.2.2-BETA.zip",
+    "sha256": "dfdf0fbea34cbab3df0d1f5593fa684ba5ea02e0ee51c031adbe42e9d28dcf1c"
   },
   "fireTvOs5": {
     "versionCode": 19,
