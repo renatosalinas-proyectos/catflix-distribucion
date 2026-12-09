@@ -3,14 +3,14 @@
   "android": {
     "versionCode": 55,
     "versionName": "0.13.24 · categorías PPV, audio en vivo y avance cada minuto",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.24-android/CatFlix-Android-0.13.24.apk",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.24-android/CatFlix-Android-0.13.24.apk",
     "sha256": "18b97d107f0b4cf7fe97529c91f32a9750e6c655e9058bad5222725ea4d4a005",
     "available": true
   },
   "googleTv": {
     "versionCode": 69,
     "versionName": "0.15.18 · categorías PPV, audio en vivo y avance cada minuto",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.18-google-tv/app-googleTv-release.apk",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.18-google-tv/CatFlix-Google-TV-0.15.18.apk",
     "sha256": "4610ff24af5450bbd3801afffe4b4395df8b7e965aae28be03f77dbd0850304a",
     "available": true
   },
@@ -46,7 +46,7 @@
   "googleTvStandard": {
     "versionCode": 69,
     "versionName": "0.15.18 · categorías PPV, audio en vivo y avance cada minuto",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.18-google-tv/app-googleTv-release.apk",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.18-google-tv/CatFlix-Google-TV-0.15.18.apk",
     "sha256": "4610ff24af5450bbd3801afffe4b4395df8b7e965aae28be03f77dbd0850304a",
     "available": true
   },
