@@ -1,14 +1,15 @@
 # CatFlix: distribución
 
-Este repositorio público guarda únicamente las versiones aprobadas para distribuir. No almacenar código fuente, credenciales Xtream, claves de firma ni datos de usuarios. Los APK se descargan desde releases públicos de este repositorio.
+Este repositorio público mantiene la página y el catálogo de descargas aprobadas. No almacenar código fuente, credenciales Xtream, claves de firma ni datos de usuarios. Los APK se descargan desde sus releases oficiales.
 
 ## Descargas directas
 
-- [CatFlix Usuario Android 0.13.24](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.24-android/CatFlix-Android-0.13.24.apk)
-- [CatFlix Google TV 0.15.18](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.18-google-tv/CatFlix-Google-TV-0.15.18.apk)
-- [CatFlix Windows x64 0.1.8 alfa](https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/catflix-windows-0.1.8/CatFlix-Windows-x64-0.1.8-ALFA.zip)
+- [CatFlix Usuario Android 0.13.28](https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.28-android/CatFlix-Android-0.13.28.apk)
+- [CatFlix Google TV 0.15.21](https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.21-google-tv/CatFlix-Google-TV-0.15.21.apk)
+- [CatFlix Usuario Philips 0.13.26](https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.26-philips-android/CatFlix-Usuario-Philips-0.13.26.apk)
+- [CatFlix Windows x64 0.2.6 beta](https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/catflix-windows-0.2.6/CatFlix-Windows-x64-0.2.6-BETA.zip)
 
-La sincronización de listas M3U compartidas sigue pendiente. Google TV 0.15.11 prioriza el primer cuadro de TV, retrasa las tareas de actualización y sincronización hasta después de que aparezca la imagen y acorta a cuatro segundos la espera inicial para probar una señal alternativa. Conserva el PiP interno de dos canales y la firma permanente para instalar sobre 0.15.10. El objetivo de cinco segundos tras la intro se verificará en el Chromecast real.
+Las ediciones Android Usuario, Google TV, Philips y Windows comparten favoritos, recientes y avance por perfil. El avance se guarda localmente cada cinco segundos y se sincroniza con la nube cada cinco minutos; al pausar, cambiar de contenido o salir se envía de inmediato. La sincronización de listas M3U compartidas sigue pendiente.
 
 ## Flujo de distribución
 

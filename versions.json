@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "android": {
-    "versionCode": 58,
-    "versionName": "0.13.27 · audio restaurado",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.27-android/CatFlix-Android-0.13.27.apk",
-    "sha256": "a63f0329920b9cd60090b5791eaf6154d7188509dab007d0023285cacbb6ac49",
+    "versionCode": 59,
+    "versionName": "0.13.28 · sincronización unificada",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.28-android/CatFlix-Android-0.13.28.apk",
+    "sha256": "82e15dabb260511dce35f83a16ac689f8dbc94f22a8cdd4eca92e4d6113fc4d7",
     "available": true
   },
   "googleTv": {
-    "versionCode": 71,
-    "versionName": "0.15.20 · audio restaurado",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.20-google-tv/CatFlix-Google-TV-0.15.20.apk",
-    "sha256": "3be4e7367c523492c410f6a26fad1fbaa20ff839406a95d1180253f8ceccf9dd",
+    "versionCode": 72,
+    "versionName": "0.15.21 · sincronización unificada",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.21-google-tv/CatFlix-Google-TV-0.15.21.apk",
+    "sha256": "0d58e0f9a8462617fe4834e8a44e32b89e04fc396a5052f78fad9f56104c7ea1",
     "available": true
   },
   "admin": {
@@ -23,9 +23,9 @@
   },
   "windows": {
     "available": true,
-    "versionName": "0.2.5-beta · sincronización multimedia",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/catflix-windows-0.2.5/CatFlix-Windows-x64-0.2.5-BETA.zip",
-    "sha256": "294212b4c4e705aa7964d5ea6dff47f8bd85e4247d65a871375d3877d9be2066"
+    "versionName": "0.2.6-beta · sincronización unificada",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/catflix-windows-0.2.6/CatFlix-Windows-x64-0.2.6-BETA.zip",
+    "sha256": "45011aa4f3f64c8120a5f8f8362e4a275c273e2fd233936483699f0a1fcf4f75"
   },
   "fireTvOs5": {
     "versionCode": 19,
@@ -44,10 +44,10 @@
     "device": "Xiaomi Mi TV Stick MITV-AESP0 · Android TV 9"
   },
   "googleTvStandard": {
-    "versionCode": 71,
-    "versionName": "0.15.20 · audio restaurado",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.20-google-tv/CatFlix-Google-TV-0.15.20.apk",
-    "sha256": "3be4e7367c523492c410f6a26fad1fbaa20ff839406a95d1180253f8ceccf9dd",
+    "versionCode": 72,
+    "versionName": "0.15.21 · sincronización unificada",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.15.21-google-tv/CatFlix-Google-TV-0.15.21.apk",
+    "sha256": "0d58e0f9a8462617fe4834e8a44e32b89e04fc396a5052f78fad9f56104c7ea1",
     "available": true
   },
   "googleTvPreview": {
@@ -67,10 +67,10 @@
     "device": "Tablets Android · edición independiente"
   },
   "philipsUser": {
-    "versionCode": 56,
-    "versionName": "0.13.25 · menú de canales sin panel azul",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.25-philips-android/CatFlix-Usuario-Philips-0.13.25.apk",
-    "sha256": "d950b0351909765a5ddf6815c2ff6ac2779a912e6b4c568b60e5b3963aa4e69b",
+    "versionCode": 57,
+    "versionName": "0.13.26 · sincronización unificada",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.26-philips-android/CatFlix-Usuario-Philips-0.13.26.apk",
+    "sha256": "50409f7e009bde26c3cef0b1a581ead557131c5cdc1158833f1fe7512c244859",
     "available": true,
     "device": "Televisores Philips con Android TV"
   }
