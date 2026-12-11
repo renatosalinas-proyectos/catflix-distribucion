@@ -50,19 +50,11 @@
     "sha256": "0d58e0f9a8462617fe4834e8a44e32b89e04fc396a5052f78fad9f56104c7ea1",
     "available": true
   },
-  "googleTvPreview": {
-    "versionCode": 66,
-    "versionName": "0.15.15 · prueba de avance en nube y marco PiP 2",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.15-google-tv-cloud-pip-preview/CatFlix-Google-TV-Preview-0.15.15.apk",
-    "sha256": "6d5b5cf214f4f8b86ac8b32bcb17d078547a7356d7d298943ec868b9d0029692",
-    "available": true,
-    "device": "Google TV · edición de prueba separada"
-  },
   "tabletUser": {
-    "versionCode": 53,
-    "versionName": "0.13.22 · avance sincronizado cada minuto",
-    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.22-tablet/CatFlix-Usuario-Tablet-0.13.22.apk",
-    "sha256": "33ec07816740e3d2aa6cccd546e6c084fc8051ba5547ab0d5892e8e93bb50ac2",
+    "versionCode": 54,
+    "versionName": "0.13.23 · sincronización unificada",
+    "url": "https://github.com/renatosalinas-proyectos/iptv-personal/releases/download/v0.13.23-tablet/CatFlix-Usuario-Tablet-0.13.23.apk",
+    "sha256": "03e3cf2795ab3c2c52abfbe3d10d101cae176cf39144d9d5331adea45274d248",
     "available": true,
     "device": "Tablets Android · edición independiente"
   },
