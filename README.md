@@ -6,6 +6,7 @@ Este repositorio público mantiene la página y el catálogo de descargas aproba
 
 - [CatFlix Usuario Android 0.13.32](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.32-android/CatFlix-Android-0.13.32.apk)
 - [CatFlix Google TV 0.15.25](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.25-google-tv/CatFlix-Google-TV-0.15.25.apk)
+- [CatFlix Usuario Mi 0.15.26 · Xiaomi Mi TV Stick](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.26-mi-stick/CatFlix-Usuario-Mi-0.15.26.apk)
 - [CatFlix Usuario Philips 0.13.30](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.30-philips-android/CatFlix-Usuario-Philips-0.13.30.apk)
 - [CatFlix Usuario Tablet 0.13.27](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.27-tablet/CatFlix-Usuario-Tablet-0.13.27.apk)
 - [CatFlix Windows x64 0.2.6 beta](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/catflix-windows-0.2.6/CatFlix-Windows-x64-0.2.6-BETA.zip)
