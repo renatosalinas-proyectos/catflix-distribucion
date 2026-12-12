@@ -4,10 +4,10 @@ Este repositorio público mantiene la página y el catálogo de descargas aproba
 
 ## Descargas directas
 
-- [CatFlix Usuario Android 0.13.30](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.30-android/CatFlix-Android-0.13.30.apk)
-- [CatFlix Google TV 0.15.23](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.23-google-tv/CatFlix-Google-TV-0.15.23.apk)
-- [CatFlix Usuario Philips 0.13.28](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.28-philips-android/CatFlix-Usuario-Philips-0.13.28.apk)
-- [CatFlix Usuario Tablet 0.13.25](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.25-tablet/CatFlix-Usuario-Tablet-0.13.25.apk)
+- [CatFlix Usuario Android 0.13.31](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.31-android/CatFlix-Android-0.13.31.apk)
+- [CatFlix Google TV 0.15.24](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.24-google-tv/CatFlix-Google-TV-0.15.24.apk)
+- [CatFlix Usuario Philips 0.13.29](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.29-philips-android/CatFlix-Usuario-Philips-0.13.29.apk)
+- [CatFlix Usuario Tablet 0.13.26](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.26-tablet/CatFlix-Usuario-Tablet-0.13.26.apk)
 - [CatFlix Windows x64 0.2.6 beta](https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/catflix-windows-0.2.6/CatFlix-Windows-x64-0.2.6-BETA.zip)
 
 Las ediciones Android Usuario, Google TV, Philips, Tablet y Windows comparten favoritos, recientes y avance por perfil. El avance se guarda localmente cada cinco segundos y se sincroniza con la nube cada cinco minutos; al pausar, cambiar de contenido o salir se envía de inmediato. La sincronización de listas M3U compartidas sigue pendiente.
