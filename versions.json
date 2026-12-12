@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "android": {
-    "versionCode": 60,
-    "versionName": "0.13.29 · fútbol + PPV",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.29-android/CatFlix-Android-0.13.29.apk",
-    "sha256": "18673d08644bb005fe08a6d3a0493f44082252768f0d58d0740356f70354bba0",
+    "versionCode": 61,
+    "versionName": "0.13.30 · PPV con canales",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.30-android/CatFlix-Android-0.13.30.apk",
+    "sha256": "0fc9dfa406024e80060a39b8c428749dd25c4d189d03c7d43f2d88e5f939edfd",
     "available": true
   },
   "googleTv": {
-    "versionCode": 73,
-    "versionName": "0.15.22 · fútbol + PPV",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.22-google-tv/CatFlix-Google-TV-0.15.22.apk",
-    "sha256": "3665ecb5cf3f49e10612048add42b2414272131d8b482626db4bdb3f48325212",
+    "versionCode": 74,
+    "versionName": "0.15.23 · PPV con canales",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.23-google-tv/CatFlix-Google-TV-0.15.23.apk",
+    "sha256": "0e3bea1286b49a61c23f909fd1b4c9b4bc12c2d930931f0ea8f651d70e1e26f8",
     "available": true
   },
   "admin": {
@@ -44,25 +44,25 @@
     "device": "Xiaomi Mi TV Stick MITV-AESP0 · Android TV 9"
   },
   "googleTvStandard": {
-    "versionCode": 73,
-    "versionName": "0.15.22 · fútbol + PPV",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.22-google-tv/CatFlix-Google-TV-0.15.22.apk",
-    "sha256": "3665ecb5cf3f49e10612048add42b2414272131d8b482626db4bdb3f48325212",
+    "versionCode": 74,
+    "versionName": "0.15.23 · PPV con canales",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.23-google-tv/CatFlix-Google-TV-0.15.23.apk",
+    "sha256": "0e3bea1286b49a61c23f909fd1b4c9b4bc12c2d930931f0ea8f651d70e1e26f8",
     "available": true
   },
   "tabletUser": {
-    "versionCode": 55,
-    "versionName": "0.13.24 · fútbol + PPV",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.24-tablet/CatFlix-Usuario-Tablet-0.13.24.apk",
-    "sha256": "1c6fd48d52641a85832362f03d2ab6ff8abeaa3e768c20750ac6da2d213837d3",
+    "versionCode": 56,
+    "versionName": "0.13.25 · PPV con canales",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.25-tablet/CatFlix-Usuario-Tablet-0.13.25.apk",
+    "sha256": "0b439e74fe43ee8d0b35450c75b547a7436276e65a0fff1d41bc885e7945f23a",
     "available": true,
     "device": "Tablets Android · edición independiente"
   },
   "philipsUser": {
-    "versionCode": 58,
-    "versionName": "0.13.27 · fútbol + PPV",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.27-philips-android/CatFlix-Usuario-Philips-0.13.27.apk",
-    "sha256": "6980f24dfd47140a93ad43e053b7f937d0f68e2be015c96144d4eb7d73279b92",
+    "versionCode": 59,
+    "versionName": "0.13.28 · PPV con canales",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.28-philips-android/CatFlix-Usuario-Philips-0.13.28.apk",
+    "sha256": "8069ef667025f87b534a922d984bda706f9ff6ad2e4f778a4f060de82c78242d",
     "available": true
   }
 }
