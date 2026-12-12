@@ -59,10 +59,10 @@
     "device": "Tablets Android · edición independiente"
   },
   "philipsUser": {
-    "versionCode": 60,
-    "versionName": "0.13.29 · categorías corregidas",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.29-philips-android/CatFlix-Usuario-Philips-0.13.29.apk",
-    "sha256": "efb58f8532be6d8996ac7e1eab41db273d66a2b8b49493073e358d287abc5bd4",
+    "versionCode": 61,
+    "versionName": "0.13.30 · inicio y categorías corregidos",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.30-philips-android/CatFlix-Usuario-Philips-0.13.30.apk",
+    "sha256": "9091eb012c8302f43eaee612eec891dd19884b2b680b341e9f30e45e04fa9095",
     "available": true
   }
 }
