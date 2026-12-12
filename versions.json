@@ -36,10 +36,10 @@
     "device": "Fire TV Stick (2.ª gen., Fire OS 5)"
   },
   "miStick": {
-    "versionCode": 68,
-    "versionName": "0.15.17 · Xiaomi Mi TV Stick (Android 9)",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.17-google-tv/app-googleTv-release.apk",
-    "sha256": "194da6a333dc986edc5a892a017ffb0c1db9b185e9c9c642d1a6460a3b09ee82",
+    "versionCode": 77,
+    "versionName": "0.15.26 · inicio y categorías optimizados",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.26-mi-stick/CatFlix-Usuario-Mi-0.15.26.apk",
+    "sha256": "78b914a7ef01c486b667b8df224edbd8eb46ab3f4d434046473f7ab1e7742a49",
     "available": true,
     "device": "Xiaomi Mi TV Stick MITV-AESP0 · Android TV 9"
   },
