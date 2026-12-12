@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "android": {
-    "versionCode": 62,
-    "versionName": "0.13.31 · categorías corregidas",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.31-android/CatFlix-Android-0.13.31.apk",
-    "sha256": "c9a1d873b6184fc1f7c3901a44922ad157b2fa6487474af0b90be70afe98b6bb",
+    "versionCode": 63,
+    "versionName": "0.13.32 · inicio y categorías optimizados",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.32-android/CatFlix-Android-0.13.32.apk",
+    "sha256": "b70202b39d87a79f35f8271a21ebae3f540cafad4cb87fd113b9fa4ff9ec7dce",
     "available": true
   },
   "googleTv": {
@@ -51,10 +51,10 @@
     "available": true
   },
   "tabletUser": {
-    "versionCode": 57,
-    "versionName": "0.13.26 · categorías corregidas",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.26-tablet/CatFlix-Usuario-Tablet-0.13.26.apk",
-    "sha256": "241fd7a681219b86261c03a8244df71ae1a952b7a098367d96dd054ffb621907",
+    "versionCode": 58,
+    "versionName": "0.13.27 · inicio y categorías optimizados",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.13.27-tablet/CatFlix-Usuario-Tablet-0.13.27.apk",
+    "sha256": "24409e205869012e34b455b20e0494f6b41f93aea79f00980af70110e04e2091",
     "available": true,
     "device": "Tablets Android · edición independiente"
   },
