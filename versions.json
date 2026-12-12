@@ -8,10 +8,10 @@
     "available": true
   },
   "googleTv": {
-    "versionCode": 75,
-    "versionName": "0.15.24 · categorías corregidas",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.24-google-tv/CatFlix-Google-TV-0.15.24.apk",
-    "sha256": "80ba2eb5acfc04cf5d65f3494a640287828e80f64461b39c1f8e1c58fa01b2d7",
+    "versionCode": 76,
+    "versionName": "0.15.25 · inicio y categorías optimizados",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.25-google-tv/CatFlix-Google-TV-0.15.25.apk",
+    "sha256": "75a87678d834fc77322dca8e26e5569946fdc862ef14ff4efb7810b023d7450c",
     "available": true
   },
   "admin": {
@@ -44,10 +44,10 @@
     "device": "Xiaomi Mi TV Stick MITV-AESP0 · Android TV 9"
   },
   "googleTvStandard": {
-    "versionCode": 75,
-    "versionName": "0.15.24 · categorías corregidas",
-    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.24-google-tv/CatFlix-Google-TV-0.15.24.apk",
-    "sha256": "80ba2eb5acfc04cf5d65f3494a640287828e80f64461b39c1f8e1c58fa01b2d7",
+    "versionCode": 76,
+    "versionName": "0.15.25 · inicio y categorías optimizados",
+    "url": "https://github.com/renatosalinas-proyectos/catflix-distribucion/releases/download/v0.15.25-google-tv/CatFlix-Google-TV-0.15.25.apk",
+    "sha256": "75a87678d834fc77322dca8e26e5569946fdc862ef14ff4efb7810b023d7450c",
     "available": true
   },
   "tabletUser": {
